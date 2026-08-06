@@ -1,11 +1,11 @@
 resource "aws_security_group" "web" {
   name        = "${var.name_prefix}-web-sg"
-  description = "Web Security Group."
+  description = "Public HTTP for the training web server."
   vpc_id      = var.vpc_id
 
 
   ingress {
-    description = "Public HTTP"
+    description = "HTTP"
     from_port   = 80
     to_port     = 80
     protocol    = "tcp"

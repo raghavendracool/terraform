@@ -18,7 +18,13 @@ encrypt      = true
 use_lockfile = true
 "@ | Set-Content -Path "backend.hcl" -Encoding UTF8
 
-    terraform init -backend-config=backend.hcl -reconfigure
+    $terraformArguments = @(
+        "init"
+        "-backend-config=backend.hcl"
+        "-reconfigure"
+    )
+
+    & terraform @terraformArguments
 
     if ($LASTEXITCODE -ne 0) {
         throw "Backend reconfiguration failed."

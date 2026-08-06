@@ -32,8 +32,15 @@ variable "instance_type" {
   default     = "t3.micro"
 }
 
-variable "vpc_cidr" { type = string default = "10.41.0.0/16" }
-variable "public_subnet_cidr" { type = string default = "10.41.1.0/24" }
+variable "vpc_cidr" {
+  type    = string
+  default = "10.41.0.0/16"
+}
+
+variable "public_subnet_cidr" {
+  type    = string
+  default = "10.41.1.0/24"
+}
 
 variable "additional_buckets" {
   type = map(object({
