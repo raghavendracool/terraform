@@ -1,0 +1,5 @@
+bucket       = "REPLACE_STATE_BUCKET"
+key          = "terraform-zero-to-hero/mega-project/terraform.tfstate"
+region       = "ap-south-1"
+encrypt      = true
+use_lockfile = true

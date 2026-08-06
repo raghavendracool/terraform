@@ -1,0 +1,55 @@
+name: Terraform Quality
+
+on:
+  pull_request:
+    paths:
+      - "Module-09-CI-Security-and-Testing/**"
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: Module-09-CI-Security-and-Testing/application
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: hashicorp/setup-terraform@v4.0.1
+        with:
+          terraform_version: 1.15.8
+
+      - uses: terraform-linters/setup-tflint@v6.2.2
+
+      - name: Terraform format
+        run: terraform fmt -check -recursive
+
+      - name: Terraform init
+        run: terraform init -backend=false -input=false
+
+      - name: Terraform validate
+        run: terraform validate
+
+      - name: TFLint
+        run: |
+          tflint --init
+          tflint --recursive
+
+      - name: Checkov
+        run: |
+          python -m pip install --upgrade pip
+          pip install checkov
+          checkov -d .
+
+      - name: tfsec
+        uses: aquasecurity/tfsec-action@v1.0.3
+        with:
+          working_directory: Module-09-CI-Security-and-Testing/application
+
+      - name: Terraform module test
+        working-directory: Module-09-CI-Security-and-Testing/application/modules/storage
+        run: terraform test

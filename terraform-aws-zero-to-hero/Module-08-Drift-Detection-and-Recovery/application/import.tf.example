@@ -1,0 +1,4 @@
+import {
+  to = aws_s3_bucket.imported[0]
+  id = "REPLACE_EXISTING_BUCKET_NAME"
+}

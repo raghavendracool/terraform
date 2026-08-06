@@ -1,0 +1,4 @@
+aws_region    = "ap-south-1"
+project_name  = "tf-zero-to-hero"
+environment   = "foundation"
+instance_type = "t3.micro"
