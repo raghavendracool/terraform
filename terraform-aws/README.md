@@ -1,4 +1,4 @@
-# Terraform AWS Zero-to-Hero — One State, One Execution Folder
+# SDHUB DevOps Heros — One State, One Execution Folder
 
 This edition uses **one Terraform root configuration and one logical state throughout the complete learning path**.
 

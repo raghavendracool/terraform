@@ -7,7 +7,7 @@ variable "aws_region" {
 variable "project_name" {
   description = "Lowercase project name used in resource names."
   type        = string
-  default     = "tf-zero-to-hero"
+  default     = "sdhub-terraform"
 
   validation {
     condition     = can(regex("^[a-z0-9-]+$", var.project_name))

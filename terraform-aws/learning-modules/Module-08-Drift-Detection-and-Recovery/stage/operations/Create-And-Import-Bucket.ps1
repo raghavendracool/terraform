@@ -5,7 +5,7 @@ $account = aws sts get-caller-identity --query Account --output text
 $timestamp = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
 $bucket = "tf-import-$account-$timestamp"
 
-if ($region -eq "us-east-1") {
+if ($region -eq "ap-south-1") {
     aws s3api create-bucket --bucket $bucket --region $region
 }
 else {

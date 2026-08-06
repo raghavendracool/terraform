@@ -40,9 +40,9 @@ module "additional_storage" {
 module "monitoring" {
   source = "./modules/monitoring"
 
-  name_prefix = local.name_prefix
-  instance_id = module.compute.instance_id
+  name_prefix  = local.name_prefix
+  instance_id  = module.compute.instance_id
   enable_alarm = var.enable_cpu_alarm
-  threshold   = 70
-  tags        = local.common_tags
+  threshold    = 70
+  tags         = local.common_tags
 }

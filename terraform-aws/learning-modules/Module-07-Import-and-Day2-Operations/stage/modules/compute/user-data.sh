@@ -22,10 +22,10 @@ cat > /var/www/html/index.html <<EOF
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Terraform AWS Zero-to-Hero</title>
+  <title>SDHUB DevOps Heros</title>
 </head>
 <body>
-  <h1>Terraform AWS Zero-to-Hero</h1>
+  <h1>SDHUB DevOps Heros</h1>
   <p>Ubuntu and NGINX are running.</p>
   <p>Instance ID: ${INSTANCE_ID}</p>
   <p>Availability Zone: ${AZ}</p>
