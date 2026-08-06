@@ -47,6 +47,7 @@ module "application_storage" {
 
   bucket_name       = "${local.name_prefix}-app-${data.aws_caller_identity.current.account_id}"
   enable_versioning = true
+  force_destroy     = true
   tags              = merge(local.common_tags, { Purpose = "ApplicationStorage" })
 }
 
@@ -56,6 +57,7 @@ module "additional_storage" {
 
   bucket_name       = "${local.name_prefix}-${each.key}-${data.aws_caller_identity.current.account_id}"
   enable_versioning = each.value.enable_versioning
+  force_destroy     = true
   tags              = merge(local.common_tags, { Purpose = each.value.purpose })
 }
 
