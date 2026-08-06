@@ -1,0 +1,44 @@
+trigger: none
+
+schedules:
+  - cron: "30 1 * * *"
+    displayName: Nightly drift check
+    branches:
+      include:
+        - main
+    always: true
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - checkout: self
+
+  - bash: |
+      set -euo pipefail
+      terraform version
+      aws sts get-caller-identity
+    displayName: Verify tools and AWS identity
+
+  - bash: |
+      set -euo pipefail
+      cat > backend.hcl <<EOF
+      bucket       = "$(TF_STATE_BUCKET)"
+      key          = "terraform-aws/main/terraform.tfstate"
+      region       = "$(AWS_REGION)"
+      encrypt      = true
+      use_lockfile = true
+      EOF
+      terraform init -backend-config=backend.hcl -input=false
+    workingDirectory: terraform-live
+    displayName: Terraform init
+
+  - bash: |
+      set +e
+      terraform plan -detailed-exitcode -input=false -no-color | tee drift-plan.txt
+      code=${PIPESTATUS[0]}
+      set -e
+      if [ "$code" -eq 1 ]; then exit 1; fi
+      echo "Terraform exit code: $code"
+    workingDirectory: terraform-live
+    displayName: Detect changes

@@ -1,85 +1,100 @@
-# Terraform AWS Zero-to-Hero
+# Terraform AWS Zero-to-Hero — One State, One Execution Folder
 
-A progressive, hands-on Terraform learning repository for AWS.
+This edition uses **one Terraform root configuration and one logical state throughout the complete learning path**.
 
-The same application evolves module by module. Students do not complete disconnected examples. They begin with one Ubuntu EC2 server and continuously improve it until it becomes a modular, multi-environment, remotely managed, drift-controlled, tested, and automated AWS platform.
+Students never run Terraform inside the module lesson folders.
 
-## Learning Evolution
+They always run Terraform here:
 
-```mermaid
-flowchart LR
-    M1[01 Basic EC2] --> M2[02 Remote State + Locking]
-    M2 --> M3[03 Child Modules + S3]
-    M3 --> M4[04 Custom VPC + Variables]
-    M4 --> M5[05 Dev QA Prod Workspaces]
-    M5 --> M6[06 count for_each Dynamic Lifecycle]
-    M6 --> M7[07 Import Replace Refresh]
-    M7 --> M8[08 Drift Detection and Recovery]
-    M8 --> M9[09 CI Security Testing]
-    M9 --> M10[10 Highly Available Mega Project]
+```text
+terraform-live/
 ```
 
-## Module Map
+The module folders contain the source snapshot for each learning stage. A loader script copies the selected stage into `terraform-live` while preserving:
 
-| Module | Enhancement | Main Practical Result |
-|---:|---|---|
-| 01 | First Terraform configuration | Ubuntu EC2 and NGINX in the default VPC |
-| 02 | Remote state and locking | Existing EC2 state migrated to S3; DynamoDB and S3 locking demonstrated |
-| 03 | Module refactoring | Existing EC2 moved into a child module without recreation; secure S3 added |
-| 04 | Network and variable design | Custom VPC, subnet, route, reusable modules, tfvars |
-| 05 | Multi-environment workspaces | Foundation, dev, QA, and production state separation |
-| 06 | Iteration and lifecycle | `for_each`, `count`, dynamic blocks, conditions, for expressions |
-| 07 | Day-2 operations | Import, replace, refresh-only, moved/state commands |
-| 08 | Drift control | Manual AWS change, detection, reconciliation |
-| 09 | CI, security, and tests | GitHub Actions, Azure DevOps, OIDC, TFLint, Checkov, tfsec, tests |
-| 10 | AWS mega project | ALB, Launch Template, ASG, Multi-AZ Ubuntu web tier, scaling, S3 website |
+- `.terraform/`
+- `.terraform.lock.hcl`
+- `terraform.tfstate`
+- `terraform.tfstate.backup`
+- `backend.hcl`
 
-## Student Workflow
+## State Evolution
 
-For each module:
+```text
+Module 01
+Local terraform-live/terraform.tfstate
+        |
+        | Module 02: terraform init -migrate-state
+        v
+One S3 state object
+s3://STATE-BUCKET/terraform-aws/main/terraform.tfstate
+        |
+        +--> Module 03 enhancements
+        +--> Module 04 enhancements
+        +--> Module 05 enhancements
+        +--> Module 06 enhancements
+        +--> Module 07 enhancements
+        +--> Module 08 enhancements
+        +--> Module 09 enhancements
+        +--> Module 10 mega-project transition
+```
 
-1. Read **Previous State**.
-2. Review **Enhancement in This Module**.
-3. Compare the previous and current architecture.
-4. Initialize the same remote backend.
-5. Run `terraform plan`.
-6. Predict which resources will be created, updated, moved, or replaced.
-7. Apply and validate.
-8. Complete the break-and-fix exercise.
-9. Continue to the next module.
+## Important Workspace Decision
 
-## Prerequisites
+Terraform workspaces create separate state instances. Therefore, the main progressive project does **not** use workspaces.
 
-- AWS sandbox account
-- Terraform 1.15.8
-- AWS CLI v2
-- Git
-- Ubuntu, WSL, or Git Bash
-- Permissions for EC2, VPC, S3, DynamoDB, CloudWatch, IAM, ELB, and Auto Scaling labs
+Workspaces are explained in Module 05, but dev, QA, and production are demonstrated through `.tfvars` plans while only one selected environment is applied to the single course state.
 
-Run:
+For real production isolation, use separate states and preferably separate AWS accounts.
+
+## Progressive Modules
+
+| Module | Enhancement to the same state |
+|---:|---|
+| 01 | Create Ubuntu EC2 and NGINX |
+| 02 | Add S3 backend and DynamoDB legacy locking, then migrate the same state |
+| 03 | Refactor EC2 into child modules using `moved` blocks; add secure S3 |
+| 04 | Add custom VPC, subnet, route, and stronger variable design |
+| 05 | Add dev/QA/prod tfvars; explain why workspaces would create more states |
+| 06 | Add `for_each`, `count`, dynamic blocks, conditions, and lifecycle |
+| 07 | Import an existing S3 bucket; practice replace and refresh-only |
+| 08 | Create and repair infrastructure drift |
+| 09 | Add CI/CD, security scans, and Terraform tests |
+| 10 | Transform the same state into an ALB and Auto Scaling mega project |
+
+## Start
+
+PowerShell:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\scripts\preflight.ps1
+.\scripts\Load-Module.ps1 -Module 1
+cd .\terraform-live
+terraform init
+terraform plan
+terraform apply
+```
+
+Git Bash:
 
 ```bash
-chmod +x scripts/*.sh
-./scripts/preflight.sh
+bash scripts/preflight.sh
+bash scripts/load-module.sh 1
+cd terraform-live
+terraform init
+terraform plan
+terraform apply
 ```
 
-## Important Safety Rules
+## Never Do This
 
-- Never commit state files, plan files, private keys, AWS keys, backend files, or secret tfvars.
-- Use a sandbox AWS account.
-- Review every plan before applying.
-- Keep the same backend bucket, state key, and workspace while progressing through Modules 02–09.
-- Do not run two applies against the same state concurrently.
-- Destroy student environments after class.
-- The mega project creates an Application Load Balancer and other chargeable resources.
+Do not run Terraform inside:
 
-## Current Terraform Practices Used Here
+```text
+learning-modules/Module-XX-*/stage/
+terraform-live/modules/network/
+terraform-live/modules/compute/
+```
 
-- Terraform 1.15.8
-- S3 native state locking with `use_lockfile = true`
-- DynamoDB locking retained only for legacy learning and migration
-- `-replace` instead of deprecated taint workflows
-- refresh-only mode instead of standalone `terraform refresh`
-- `moved` blocks when refactoring resources into modules
-- OIDC for GitHub-to-AWS authentication
+Only `terraform-live` owns the state.

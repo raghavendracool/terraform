@@ -1,0 +1,33 @@
+variable "aws_region" {
+  description = "AWS Region used by the course."
+  type        = string
+  default     = "ap-south-1"
+}
+
+variable "project_name" {
+  description = "Lowercase project name used in resource names."
+  type        = string
+  default     = "tf-zero-to-hero"
+
+  validation {
+    condition     = can(regex("^[a-z0-9-]+$", var.project_name))
+    error_message = "project_name must contain only lowercase letters, numbers, and hyphens."
+  }
+}
+
+variable "environment" {
+  description = "Environment represented by the single course state."
+  type        = string
+  default     = "dev"
+
+  validation {
+    condition     = contains(["dev", "qa", "prod"], var.environment)
+    error_message = "environment must be dev, qa, or prod."
+  }
+}
+
+variable "instance_type" {
+  description = "EC2 instance type."
+  type        = string
+  default     = "t3.micro"
+}

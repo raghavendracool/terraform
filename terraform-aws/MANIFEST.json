@@ -1,1354 +1,1190 @@
 [
   {
     "path": ".gitignore",
-    "size": 208
-  },
-  {
-    "path": "LICENSE",
-    "size": 337
-  },
-  {
-    "path": "LOCAL-VALIDATION-BEFORE-CLASS.md",
-    "size": 2630
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/README.md",
-    "size": 1564
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/README.md",
-    "size": 148
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/data.tf",
-    "size": 493
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/locals.tf",
-    "size": 221
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/main.tf",
-    "size": 1073
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/outputs.tf",
-    "size": 256
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/terraform.tfvars.example",
-    "size": 119
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/variables.tf",
-    "size": 459
-  },
-  {
-    "path": "Module-01-EC2-Starting-Point/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/README.md",
-    "size": 1803
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/README.md",
-    "size": 310
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/backend-configs/legacy-dynamodb.hcl.example",
-    "size": 206
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/backend-configs/migration-both.hcl.example",
-    "size": 228
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/data.tf",
-    "size": 493
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/locals.tf",
-    "size": 221
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/main.tf",
-    "size": 1073
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/outputs.tf",
-    "size": 256
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/terraform.tfvars.example",
-    "size": 119
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/transition/copy-local-state-from-module-01.sh",
-    "size": 641
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/transition/generate-backend-configs.sh",
-    "size": 829
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/variables.tf",
-    "size": 459
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/README.md",
-    "size": 195
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/data.tf",
-    "size": 71
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/main.tf",
-    "size": 1257
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/outputs.tf",
-    "size": 320
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/providers.tf",
-    "size": 45
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/variables.tf",
-    "size": 299
-  },
-  {
-    "path": "Module-02-Remote-State-and-Locking/backend-bootstrap/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-03-Module-Refactoring/README.md",
-    "size": 1650
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/data.tf",
-    "size": 534
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/locals.tf",
-    "size": 221
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/main.tf",
-    "size": 555
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/compute/main.tf",
-    "size": 1014
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/compute/variables.tf",
-    "size": 241
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/outputs.tf",
-    "size": 264
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/variables.tf",
-    "size": 261
-  },
-  {
-    "path": "Module-03-Module-Refactoring/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/README.md",
-    "size": 1733
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/config/dev.tfvars",
-    "size": 131
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/config/foundation.tfvars",
-    "size": 237
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/config/prod.tfvars",
-    "size": 132
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/config/qa.tfvars",
-    "size": 130
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/locals.tf",
-    "size": 221
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/main.tf",
-    "size": 848
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/compute/main.tf",
-    "size": 1014
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/compute/variables.tf",
-    "size": 241
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/network/main.tf",
-    "size": 1029
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/network/outputs.tf",
-    "size": 108
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/network/variables.tf",
-    "size": 220
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/outputs.tf",
-    "size": 258
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/variables.tf",
-    "size": 949
-  },
-  {
-    "path": "Module-04-Network-and-Variable-Design/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/README.md",
-    "size": 1881
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/backend-configs/workspaces.hcl.example",
-    "size": 277
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/config/dev.tfvars",
-    "size": 131
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/config/foundation.tfvars",
-    "size": 237
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/config/prod.tfvars",
-    "size": 132
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/config/qa.tfvars",
-    "size": 130
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/locals.tf",
-    "size": 420
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/main.tf",
-    "size": 1094
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/compute/main.tf",
-    "size": 1014
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/compute/variables.tf",
-    "size": 241
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/network/main.tf",
-    "size": 1029
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/network/outputs.tf",
-    "size": 108
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/network/variables.tf",
-    "size": 220
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/outputs.tf",
-    "size": 313
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/variables.tf",
-    "size": 1043
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-05-Multi-Environment-Workspaces/application/workspace-commands.sh",
-    "size": 314
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/README.md",
-    "size": 1761
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/backend-configs/workspaces.hcl.example",
-    "size": 277
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/config/dev.tfvars",
-    "size": 131
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/config/foundation.tfvars",
-    "size": 237
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/config/prod.tfvars",
-    "size": 132
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/config/qa.tfvars",
-    "size": 130
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/locals.tf",
-    "size": 601
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/main.tf",
-    "size": 1803
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/compute/main.tf",
-    "size": 1229
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/compute/variables.tf",
-    "size": 431
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/monitoring/main.tf",
-    "size": 581
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/monitoring/outputs.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/monitoring/variables.tf",
-    "size": 228
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/monitoring/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/network/main.tf",
-    "size": 1029
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/network/outputs.tf",
-    "size": 108
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/network/variables.tf",
-    "size": 220
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/outputs.tf",
-    "size": 532
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/variables.tf",
-    "size": 1668
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-06-Iteration-and-Lifecycle/application/workspace-commands.sh",
-    "size": 314
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/README.md",
-    "size": 1789
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/backend-configs/workspaces.hcl.example",
-    "size": 277
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/config/dev.tfvars",
-    "size": 131
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/config/foundation.tfvars",
-    "size": 237
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/config/prod.tfvars",
-    "size": 132
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/config/qa.tfvars",
-    "size": 130
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/import.tf.example",
-    "size": 82
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/imported-resource.tf",
-    "size": 515
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/locals.tf",
-    "size": 601
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/main.tf",
-    "size": 1803
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/compute/main.tf",
-    "size": 1229
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/compute/variables.tf",
-    "size": 431
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/monitoring/main.tf",
-    "size": 581
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/monitoring/outputs.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/monitoring/variables.tf",
-    "size": 228
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/monitoring/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/network/main.tf",
-    "size": 1029
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/network/outputs.tf",
-    "size": 108
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/network/variables.tf",
-    "size": 220
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/operations/create-and-import-bucket.sh",
-    "size": 644
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/operations/inspect-state.sh",
-    "size": 138
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/operations/plan-replace-ec2.sh",
-    "size": 96
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/operations/refresh-only.sh",
-    "size": 67
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/operations/state-rm-warning.md",
-    "size": 298
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/outputs.tf",
-    "size": 532
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/variables-import.tf",
-    "size": 182
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/variables.tf",
-    "size": 1668
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-07-Import-and-Day2-Operations/application/workspace-commands.sh",
-    "size": 314
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/README.md",
-    "size": 1824
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/backend-configs/workspaces.hcl.example",
-    "size": 277
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/config/dev.tfvars",
-    "size": 131
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/config/foundation.tfvars",
-    "size": 237
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/config/prod.tfvars",
-    "size": 132
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/config/qa.tfvars",
-    "size": 130
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/drift/SCENARIOS.md",
-    "size": 393
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/drift/cause-ec2-tag-drift.sh",
-    "size": 332
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/drift/detect-drift.sh",
-    "size": 503
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/drift/restore-code-authority.sh",
-    "size": 104
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/import.tf.example",
-    "size": 82
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/imported-resource.tf",
-    "size": 515
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/locals.tf",
-    "size": 601
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/main.tf",
-    "size": 1803
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/compute/main.tf",
-    "size": 1229
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/compute/variables.tf",
-    "size": 431
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/monitoring/main.tf",
-    "size": 581
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/monitoring/outputs.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/monitoring/variables.tf",
-    "size": 228
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/monitoring/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/network/main.tf",
-    "size": 1029
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/network/outputs.tf",
-    "size": 108
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/network/variables.tf",
-    "size": 220
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/operations/create-and-import-bucket.sh",
-    "size": 644
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/operations/inspect-state.sh",
-    "size": 138
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/operations/plan-replace-ec2.sh",
-    "size": 96
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/operations/refresh-only.sh",
-    "size": 67
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/operations/state-rm-warning.md",
-    "size": 298
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/outputs.tf",
-    "size": 532
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/variables-import.tf",
-    "size": 182
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/variables.tf",
-    "size": 1668
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-08-Drift-Detection-and-Recovery/application/workspace-commands.sh",
-    "size": 314
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/README.md",
-    "size": 1662
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/SECURITY-NOTES.md",
-    "size": 372
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/.tflint.hcl",
-    "size": 96
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/backend-configs/modern-s3-lock.hcl.example",
-    "size": 176
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/backend-configs/workspaces.hcl.example",
-    "size": 277
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/config/dev.tfvars",
-    "size": 131
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/config/foundation.tfvars",
-    "size": 237
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/config/prod.tfvars",
-    "size": 132
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/config/qa.tfvars",
-    "size": 130
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/drift/SCENARIOS.md",
-    "size": 393
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/drift/cause-ec2-tag-drift.sh",
-    "size": 332
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/drift/detect-drift.sh",
-    "size": 503
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/drift/restore-code-authority.sh",
-    "size": 104
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/import.tf.example",
-    "size": 82
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/imported-resource.tf",
-    "size": 515
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/locals.tf",
-    "size": 601
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/main.tf",
-    "size": 1803
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/compute/main.tf",
-    "size": 1229
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/compute/outputs.tf",
-    "size": 184
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/compute/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/compute/variables.tf",
-    "size": 431
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/compute/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/monitoring/main.tf",
-    "size": 581
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/monitoring/outputs.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/monitoring/variables.tf",
-    "size": 228
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/monitoring/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/network/main.tf",
-    "size": 1029
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/network/outputs.tf",
-    "size": 108
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/network/variables.tf",
-    "size": 220
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/storage/main.tf",
-    "size": 743
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/storage/outputs.tf",
-    "size": 119
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/storage/tests/storage.tftest.hcl",
-    "size": 587
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/storage/variables.tf",
-    "size": 216
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/modules/storage/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/moved.tf",
-    "size": 167
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/operations/create-and-import-bucket.sh",
-    "size": 644
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/operations/inspect-state.sh",
-    "size": 138
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/operations/plan-replace-ec2.sh",
-    "size": 96
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/operations/refresh-only.sh",
-    "size": 67
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/operations/state-rm-warning.md",
-    "size": 298
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/outputs.tf",
-    "size": 532
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/variables-import.tf",
-    "size": 182
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/variables.tf",
-    "size": 1668
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/application/workspace-commands.sh",
-    "size": 314
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/azure-devops/azure-pipelines-drift.yml",
-    "size": 2054
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/github-actions/README.md",
-    "size": 337
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/github-actions/drift.yml",
-    "size": 2708
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/github-actions/quality.yml",
-    "size": 1242
-  },
-  {
-    "path": "Module-09-CI-Security-and-Testing/oidc/trust-policy.json",
-    "size": 539
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/README.md",
-    "size": 2345
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/backend.hcl.example",
-    "size": 177
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/backend.tf",
-    "size": 32
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/data.tf",
-    "size": 446
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/locals.tf",
-    "size": 232
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/main.tf",
-    "size": 1616
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/autoscaling/main.tf",
-    "size": 1732
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/autoscaling/outputs.tf",
-    "size": 77
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/autoscaling/user-data.sh",
-    "size": 881
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/autoscaling/variables.tf",
-    "size": 478
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/autoscaling/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/load-balancer/main.tf",
-    "size": 927
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/load-balancer/outputs.tf",
-    "size": 126
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/load-balancer/variables.tf",
-    "size": 227
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/load-balancer/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/network/locals.tf",
-    "size": 177
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/network/main.tf",
-    "size": 1093
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/network/outputs.tf",
-    "size": 159
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/network/variables.tf",
-    "size": 234
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/network/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/security/main.tf",
-    "size": 1013
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/security/outputs.tf",
-    "size": 143
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/security/variables.tf",
-    "size": 123
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/security/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/static-site/main.tf",
-    "size": 1535
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/static-site/outputs.tf",
-    "size": 110
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/static-site/variables.tf",
-    "size": 87
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/modules/static-site/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/outputs.tf",
-    "size": 259
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/providers.tf",
-    "size": 96
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/validation/check-alb.sh",
-    "size": 241
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/validation/check-targets.sh",
-    "size": 397
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/variables.tf",
-    "size": 708
-  },
-  {
-    "path": "Module-10-AWS-Mega-Project/platform/versions.tf",
-    "size": 166
-  },
-  {
-    "path": "PROGRESSION-MAP.md",
-    "size": 1600
+    "size": 281
   },
   {
     "path": "README.md",
-    "size": 3361
+    "size": 2863
   },
   {
-    "path": "REFERENCES.md",
-    "size": 851
+    "path": "Reference-Guides/Commands.md",
+    "size": 369
   },
   {
-    "path": "Reference-Guides/Cleanup-Checklist.md",
-    "size": 509
+    "path": "Reference-Guides/Final-Cleanup.md",
+    "size": 714
   },
   {
-    "path": "Reference-Guides/Interview-Questions.md",
-    "size": 1674
-  },
-  {
-    "path": "Reference-Guides/Terraform-Blocks-and-Language.md",
-    "size": 5007
-  },
-  {
-    "path": "Reference-Guides/Terraform-Commands.md",
-    "size": 1212
-  },
-  {
-    "path": "Reference-Guides/Troubleshooting.md",
-    "size": 1486
+    "path": "Reference-Guides/Terraform-Blocks.md",
+    "size": 1704
   },
   {
     "path": "START-HERE.md",
-    "size": 999
+    "size": 953
   },
   {
-    "path": "scripts/make-scripts-executable.sh",
-    "size": 128
+    "path": "STATE-DESIGN.md",
+    "size": 1210
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/README.md",
+    "size": 491
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/data.tf",
+    "size": 493
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/locals.tf",
+    "size": 224
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/main.tf",
+    "size": 1036
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/outputs.tf",
+    "size": 125
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/variables.tf",
+    "size": 866
+  },
+  {
+    "path": "learning-modules/Module-01-EC2-Foundation/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/MIGRATION-STEPS.md",
+    "size": 357
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/README.md",
+    "size": 603
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/data.tf",
+    "size": 493
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/locals.tf",
+    "size": 224
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/main.tf",
+    "size": 1036
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/outputs.tf",
+    "size": 125
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/variables.tf",
+    "size": 866
+  },
+  {
+    "path": "learning-modules/Module-02-Remote-State-and-Locking/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/README.md",
+    "size": 591
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/data.tf",
+    "size": 493
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/locals.tf",
+    "size": 224
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/main.tf",
+    "size": 572
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/compute/main.tf",
+    "size": 1055
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/compute/variables.tf",
+    "size": 234
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/outputs.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/variables.tf",
+    "size": 866
+  },
+  {
+    "path": "learning-modules/Module-03-Refactor-Into-Modules/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/README.md",
+    "size": 577
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/config/dev.tfvars",
+    "size": 131
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/locals.tf",
+    "size": 224
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/main.tf",
+    "size": 852
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/compute/main.tf",
+    "size": 1055
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/compute/variables.tf",
+    "size": 234
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/network/main.tf",
+    "size": 996
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/network/outputs.tf",
+    "size": 103
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/network/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/outputs.tf",
+    "size": 259
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/variables.tf",
+    "size": 1018
+  },
+  {
+    "path": "learning-modules/Module-04-Custom-Network-and-Variables/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/README.md",
+    "size": 632
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/WORKSPACES-EXPLAINED.md",
+    "size": 500
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/config/dev.tfvars",
+    "size": 131
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/config/prod.tfvars",
+    "size": 132
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/config/qa.tfvars",
+    "size": 130
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/locals.tf",
+    "size": 224
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/main.tf",
+    "size": 852
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/compute/main.tf",
+    "size": 1055
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/compute/variables.tf",
+    "size": 234
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/network/main.tf",
+    "size": 996
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/network/outputs.tf",
+    "size": 103
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/network/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/outputs.tf",
+    "size": 259
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/variables.tf",
+    "size": 1018
+  },
+  {
+    "path": "learning-modules/Module-05-Environment-Configuration/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/README.md",
+    "size": 669
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/locals.tf",
+    "size": 412
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/main.tf",
+    "size": 1498
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/compute/main.tf",
+    "size": 1210
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/compute/variables.tf",
+    "size": 424
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/monitoring/main.tf",
+    "size": 514
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/monitoring/outputs.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/monitoring/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/monitoring/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/network/main.tf",
+    "size": 996
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/network/outputs.tf",
+    "size": 103
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/network/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/outputs.tf",
+    "size": 476
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/variables.tf",
+    "size": 1384
+  },
+  {
+    "path": "learning-modules/Module-06-Iteration-and-Lifecycle/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/README.md",
+    "size": 638
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/imported-resource.tf",
+    "size": 505
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/locals.tf",
+    "size": 412
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/main.tf",
+    "size": 1498
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/compute/main.tf",
+    "size": 1210
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/compute/variables.tf",
+    "size": 424
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/monitoring/main.tf",
+    "size": 514
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/monitoring/outputs.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/monitoring/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/monitoring/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/network/main.tf",
+    "size": 996
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/network/outputs.tf",
+    "size": 103
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/network/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/operations/COMMANDS.md",
+    "size": 359
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/operations/Create-And-Import-Bucket.ps1",
+    "size": 749
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/outputs.tf",
+    "size": 476
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/variables-import.tf",
+    "size": 177
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/variables.tf",
+    "size": 1384
+  },
+  {
+    "path": "learning-modules/Module-07-Import-and-Day2-Operations/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/README.md",
+    "size": 646
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/drift/Cause-Drift.ps1",
+    "size": 347
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/drift/Detect-Drift.ps1",
+    "size": 668
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/drift/SCENARIOS.md",
+    "size": 391
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/imported-resource.tf",
+    "size": 505
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/locals.tf",
+    "size": 412
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/main.tf",
+    "size": 1498
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/compute/main.tf",
+    "size": 1210
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/compute/variables.tf",
+    "size": 424
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/monitoring/main.tf",
+    "size": 514
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/monitoring/outputs.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/monitoring/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/monitoring/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/network/main.tf",
+    "size": 996
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/network/outputs.tf",
+    "size": 103
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/network/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/operations/COMMANDS.md",
+    "size": 359
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/operations/Create-And-Import-Bucket.ps1",
+    "size": 749
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/outputs.tf",
+    "size": 476
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/variables-import.tf",
+    "size": 177
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/variables.tf",
+    "size": 1384
+  },
+  {
+    "path": "learning-modules/Module-08-Drift-Detection-and-Recovery/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/README.md",
+    "size": 624
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/azure-devops/azure-pipelines-drift.yml",
+    "size": 1051
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/github-actions/terraform-drift.yml",
+    "size": 1472
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/github-actions/terraform-quality.yml",
+    "size": 938
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/.tflint.hcl",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/drift/Cause-Drift.ps1",
+    "size": 347
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/drift/Detect-Drift.ps1",
+    "size": 668
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/drift/SCENARIOS.md",
+    "size": 391
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/imported-resource.tf",
+    "size": 505
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/locals.tf",
+    "size": 412
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/main.tf",
+    "size": 1498
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/compute/main.tf",
+    "size": 1210
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/compute/outputs.tf",
+    "size": 176
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/compute/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/compute/variables.tf",
+    "size": 424
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/compute/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/monitoring/main.tf",
+    "size": 514
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/monitoring/outputs.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/monitoring/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/monitoring/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/network/main.tf",
+    "size": 996
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/network/outputs.tf",
+    "size": 103
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/network/variables.tf",
+    "size": 213
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/storage/tests/storage.tftest.hcl",
+    "size": 545
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/moved.tf",
+    "size": 167
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/operations/COMMANDS.md",
+    "size": 359
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/operations/Create-And-Import-Bucket.ps1",
+    "size": 749
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/outputs.tf",
+    "size": 476
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/variables-import.tf",
+    "size": 177
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/variables.tf",
+    "size": 1384
+  },
+  {
+    "path": "learning-modules/Module-09-CI-Security-and-Testing/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/README.md",
+    "size": 742
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/TRANSITION-NOTES.md",
+    "size": 459
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/backend-outputs.tf",
+    "size": 244
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/backend-resources.tf",
+    "size": 1313
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/backend.tf",
+    "size": 32
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/data.tf",
+    "size": 405
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/locals.tf",
+    "size": 224
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/main.tf",
+    "size": 2225
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/autoscaling/main.tf",
+    "size": 1761
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/autoscaling/outputs.tf",
+    "size": 77
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/autoscaling/user-data.sh",
+    "size": 867
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/autoscaling/variables.tf",
+    "size": 471
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/autoscaling/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/load-balancer/main.tf",
+    "size": 926
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/load-balancer/outputs.tf",
+    "size": 121
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/load-balancer/variables.tf",
+    "size": 220
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/load-balancer/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/network/locals.tf",
+    "size": 177
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/network/main.tf",
+    "size": 1065
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/network/moved.tf",
+    "size": 173
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/network/outputs.tf",
+    "size": 156
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/network/variables.tf",
+    "size": 227
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/network/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/security/main.tf",
+    "size": 1003
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/security/outputs.tf",
+    "size": 138
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/security/variables.tf",
+    "size": 116
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/security/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/storage/main.tf",
+    "size": 736
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/storage/outputs.tf",
+    "size": 114
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/storage/variables.tf",
+    "size": 209
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/modules/storage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/outputs-common.tf",
+    "size": 101
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/outputs.tf",
+    "size": 248
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/providers.tf",
+    "size": 96
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/validation/Check-Mega-Project.ps1",
+    "size": 654
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/variables.tf",
+    "size": 1667
+  },
+  {
+    "path": "learning-modules/Module-10-AWS-Mega-Project/stage/versions.tf",
+    "size": 166
+  },
+  {
+    "path": "scripts/Enable-Remote-State.ps1",
+    "size": 1037
+  },
+  {
+    "path": "scripts/Load-Module.ps1",
+    "size": 1398
+  },
+  {
+    "path": "scripts/Show-State.ps1",
+    "size": 533
+  },
+  {
+    "path": "scripts/Switch-To-S3-Native-Locking.ps1",
+    "size": 749
+  },
+  {
+    "path": "scripts/load-module.sh",
+    "size": 808
+  },
+  {
+    "path": "scripts/preflight.ps1",
+    "size": 794
   },
   {
     "path": "scripts/preflight.sh",
-    "size": 426
+    "size": 299
   },
   {
-    "path": "scripts/validate-repository.sh",
-    "size": 763
+    "path": "terraform-live/README.md",
+    "size": 221
   }
 ]

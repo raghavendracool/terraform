@@ -1,45 +1,63 @@
 # Start Here
 
-## Recommended Class Sequence
+## 1. Preflight
 
-### Day 1
+PowerShell:
 
-- Module 01: Basic EC2
-- Module 02: Remote state and locking
-- Module 03: Module refactoring
-- Module 04: Custom VPC and variables
-- Module 05: Workspaces
-
-### Day 2
-
-- Module 06: Iteration and lifecycle
-- Module 07: Day-2 operations
-- Module 08: Drift management
-- Module 09: CI/CD, security, and testing
-- Module 10: Mega project walkthrough and selected deployment
-
-## Backend Continuity Rule
-
-Module 01 starts with local state.
-
-Module 02 migrates that local state into S3.
-
-Modules 03–09 must connect to the same:
-
-```text
-S3 bucket
-state key
-AWS account
-AWS Region
-Terraform workspace
+```powershell
+.\scripts\preflight.ps1
 ```
 
-A different state key makes Terraform think the infrastructure is new.
+## 2. Load Module 01
 
-## Suggested Classroom Cost Control
+```powershell
+.\scripts\Load-Module.ps1 -Module 1
+cd .\terraform-live
+```
 
-- Apply Modules 01–04 in the `default` workspace.
-- In Module 05, apply only `dev`.
-- Create QA and production workspaces but run plan only.
-- Continue Modules 06–09 in `dev`.
-- Deploy Module 10 only once as a trainer-led capstone.
+## 3. Apply
+
+```powershell
+terraform init
+terraform fmt -recursive
+terraform validate
+terraform plan -out=tfplan
+terraform apply tfplan
+terraform output
+```
+
+## 4. Continue to Module 02
+
+Return to the repository root:
+
+```powershell
+cd ..
+.\scripts\Load-Module.ps1 -Module 2
+cd .\terraform-live
+terraform plan
+terraform apply
+```
+
+This adds the backend resources to the same local state.
+
+Then migrate:
+
+```powershell
+cd ..
+.\scripts\Enable-Remote-State.ps1
+```
+
+## 5. Continue
+
+For each later module:
+
+```powershell
+.\scripts\Load-Module.ps1 -Module 3
+cd .\terraform-live
+terraform init -backend-config=backend.hcl -reconfigure
+terraform state list
+terraform plan
+terraform apply
+```
+
+Before every apply, confirm that `terraform state list` is not unexpectedly empty.
