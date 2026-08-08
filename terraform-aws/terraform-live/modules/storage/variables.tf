@@ -1,18 +1,18 @@
 variable "bucket_name" {
-  type = string
+	type = string
 }
 
 variable "enable_versioning" {
-  type    = bool
-  default = true
+	type    = bool
+	default = true
 }
 
 variable "force_destroy" {
-  type    = bool
-  default = true
+	type    = bool
+	default = true
 }
 
 variable "tags" {
-  type    = map(string)
-  default = {}
+	type    = map(string)
+	default = {}
 }

@@ -1,0 +1,10 @@
+# Copy this file to backend.hcl and set your values before init.
+# Bucket naming should match backend-resources.tf:
+# ${project_name}-state-${account_id}-${aws_region}
+
+bucket       = "sdhub-terraform-state-<account-id>-ap-south-1"
+key          = "aws-mega-prod/terraform.tfstate"
+workspace_key_prefix = "env"
+region       = "ap-south-1"
+encrypt      = true
+use_lockfile = true

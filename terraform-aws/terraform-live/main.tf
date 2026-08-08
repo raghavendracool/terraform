@@ -1,45 +1,23 @@
 module "network" {
   source = "./modules/network"
 
-  name_prefix         = local.name_prefix
-  vpc_cidr            = var.vpc_cidr
-  public_subnet_cidrs = var.public_subnet_cidrs
-  availability_zones  = slice(data.aws_availability_zones.available.names, 0, 2)
-  tags                = local.common_tags
+  name_prefix        = local.name_prefix
+  vpc_cidr           = var.vpc_cidr
+  public_subnet_cidr = var.public_subnet_cidr
+  availability_zone  = data.aws_availability_zones.available.names[0]
+  tags               = local.common_tags
 }
 
-module "security" {
-  source = "./modules/security"
+module "compute" {
+  source = "./modules/compute"
 
-  name_prefix = local.name_prefix
-  vpc_id      = module.network.vpc_id
-  tags        = local.common_tags
-}
-
-module "load_balancer" {
-  source = "./modules/load-balancer"
-
-  name_prefix           = local.name_prefix
-  vpc_id                = module.network.vpc_id
-  public_subnet_ids     = module.network.public_subnet_ids
-  alb_security_group_id = module.security.alb_security_group_id
-  tags                  = local.common_tags
-}
-
-module "autoscaling" {
-  source = "./modules/autoscaling"
-
-  name_prefix           = local.name_prefix
-  ami_id                = data.aws_ami.ubuntu.id
-  instance_type         = var.instance_type
-  public_subnet_ids     = module.network.public_subnet_ids
-  web_security_group_id = module.security.web_security_group_id
-  target_group_arn      = module.load_balancer.target_group_arn
-  min_size              = var.asg_min_size
-  desired_capacity      = var.asg_desired_capacity
-  max_size              = var.asg_max_size
-  cpu_target            = var.cpu_target
-  tags                  = local.common_tags
+  name_prefix   = local.name_prefix
+  vpc_id        = module.network.vpc_id
+  subnet_id     = module.network.public_subnet_id
+  ami_id        = data.aws_ami.ubuntu.id
+  instance_type = var.environment == "prod" ? "t3.small" : var.instance_type
+  ingress_rules = local.ingress_rules
+  tags          = local.common_tags
 }
 
 module "application_storage" {
@@ -61,13 +39,12 @@ module "additional_storage" {
   tags              = merge(local.common_tags, { Purpose = each.value.purpose })
 }
 
-resource "aws_s3_bucket" "imported" {
-  count = var.imported_bucket_name == null ? 0 : 1
+module "monitoring" {
+  source = "./modules/monitoring"
 
-  bucket = var.imported_bucket_name
-
-  tags = merge(local.common_tags, {
-    Purpose  = "ImportLab"
-    Imported = "true"
-  })
+  name_prefix  = local.name_prefix
+  instance_id  = module.compute.instance_id
+  enable_alarm = var.enable_cpu_alarm
+  threshold    = 70
+  tags         = local.common_tags
 }

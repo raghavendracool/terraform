@@ -4,7 +4,7 @@ resource "aws_s3_bucket" "terraform_state" {
   bucket = "${var.project_name}-state-${data.aws_caller_identity.current.account_id}-${var.aws_region}"
 
   lifecycle {
-    prevent_destroy = true
+    prevent_destroy = false
   }
 
   tags = {

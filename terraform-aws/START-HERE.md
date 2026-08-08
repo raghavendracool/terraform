@@ -294,7 +294,40 @@ terraform plan -out="module-07.tfplan"
 terraform show "module-07.tfplan"
 ```
 
-If this module requires importing an existing S3 bucket, follow the module README import command first, then re-run plan.
+If this module requires importing an existing S3 bucket, run this manual import flow first, then re-run plan.
+
+```powershell
+$region = if ($env:AWS_REGION) { $env:AWS_REGION } else { "ap-south-1" }
+$account = aws sts get-caller-identity --query Account --output text
+$timestamp = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+$bucket = "tf-import-$account-$timestamp"
+
+if ($region -eq "ap-south-1") {
+	aws s3api create-bucket --bucket $bucket --region $region
+}
+else {
+	aws s3api create-bucket --bucket $bucket --region $region --create-bucket-configuration "LocationConstraint=$region"
+}
+
+@"
+{
+	"imported_bucket_name": "$bucket"
+}
+"@ | Set-Content -Path "import.auto.tfvars.json" -Encoding UTF8
+
+# Verify the bucket exists in AWS before import
+aws s3api list-buckets --query "Buckets[?Name=='$bucket'].Name" --output text
+aws s3api head-bucket --bucket $bucket
+
+terraform import 'aws_s3_bucket.imported[0]' $bucket
+
+# Verify the imported address is now in Terraform state
+terraform state list | Select-String "aws_s3_bucket.imported"
+terraform state show 'aws_s3_bucket.imported[0]'
+
+terraform plan -out="module-07.tfplan"
+terraform show "module-07.tfplan"
+```
 
 Apply:
 
@@ -392,6 +425,46 @@ Apply only after careful review:
 terraform apply "module-10.tfplan"
 terraform state list
 ```
+
+## Standalone Project - AWS Mega Prod
+
+Use this when you want a separate production project instead of the progressive module flow.
+
+Project location:
+
+```text
+projects/aws-mega-prod
+```
+
+Run from repository root:
+
+```powershell
+cd .\projects\aws-mega-prod
+terraform fmt -recursive
+terraform validate
+Copy-Item .\backend.hcl.example .\backend.hcl
+terraform init -backend=false
+terraform plan -var-file="config/prod.tfvars" -target=aws_s3_bucket.terraform_state -target=aws_s3_bucket_versioning.terraform_state -target=aws_s3_bucket_server_side_encryption_configuration.terraform_state -target=aws_s3_bucket_public_access_block.terraform_state -target=aws_dynamodb_table.terraform_lock_legacy -out="bootstrap-backend.tfplan"
+terraform apply "bootstrap-backend.tfplan"
+terraform init -backend-config="backend.hcl" -reconfigure -migrate-state
+terraform plan -var-file="config/prod.tfvars" -out="prod.tfplan"
+terraform show "prod.tfplan"
+terraform apply "prod.tfplan"
+terraform output
+terraform state list
+```
+
+Read project-specific notes and import steps in:
+
+```text
+projects/aws-mega-prod/README.md
+```
+
+The standalone project supports full workspace-based deployment with:
+
+- `terraform workspace` for `dev`, `qa`, and `prod`
+- matching `config/dev.tfvars`, `config/qa.tfvars`, and `config/prod.tfvars`
+- backend state separation per workspace
 
 ## Before Every Apply
 

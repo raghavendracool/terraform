@@ -6,6 +6,10 @@ terraform-live/backend.hcl
 terraform-live/*.tfplan
 terraform-live/*.auto.tfvars.json
 terraform-live/drift-plan.txt
+projects/aws-mega-prod/.terraform/
+projects/aws-mega-prod/backend.hcl
+projects/aws-mega-prod/*.tfplan
+projects/aws-mega-prod/*.auto.tfvars.json
 *.pem
 *.key
 .env
