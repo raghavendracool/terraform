@@ -22,6 +22,34 @@ It deploys a full web stack using modules:
 - `config/qa.tfvars`: QA environment values
 - `config/prod.tfvars`: Production input values
 - `backend.hcl.example`: Backend config template
+- `Deploy-All.ps1`: One-click deploy script for dev, qa, and prod
+
+## One-Click Deployment
+
+Run from repository root:
+
+```powershell
+cd .\projects\aws-mega-prod
+powershell -ExecutionPolicy Bypass -File .\Deploy-All.ps1 -AutoApprove
+```
+
+What this script does:
+
+- Resolves AWS account id and generates `backend.hcl`
+- Bootstraps backend bucket and lock table (first run)
+- Initializes remote backend with workspace-separated state
+- Creates/selects `dev`, `qa`, `prod` workspaces
+- Runs `plan` and `apply` for each environment with matching tfvars
+
+Useful modes:
+
+```powershell
+# Plan only (no apply)
+powershell -ExecutionPolicy Bypass -File .\Deploy-All.ps1 -PlanOnly
+
+# Reuse existing backend resources (skip bootstrap)
+powershell -ExecutionPolicy Bypass -File .\Deploy-All.ps1 -SkipBackendBootstrap -AutoApprove
+```
 
 ## End-to-End Deploy with Workspaces
 

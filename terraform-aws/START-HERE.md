@@ -436,25 +436,14 @@ Project location:
 projects/aws-mega-prod
 ```
 
-Run from repository root:
+One-click deploy for `dev`, `qa`, and `prod`:
 
 ```powershell
 cd .\projects\aws-mega-prod
-terraform fmt -recursive
-terraform validate
-Copy-Item .\backend.hcl.example .\backend.hcl
-terraform init -backend=false
-terraform plan -var-file="config/prod.tfvars" -target=aws_s3_bucket.terraform_state -target=aws_s3_bucket_versioning.terraform_state -target=aws_s3_bucket_server_side_encryption_configuration.terraform_state -target=aws_s3_bucket_public_access_block.terraform_state -target=aws_dynamodb_table.terraform_lock_legacy -out="bootstrap-backend.tfplan"
-terraform apply "bootstrap-backend.tfplan"
-terraform init -backend-config="backend.hcl" -reconfigure -migrate-state
-terraform plan -var-file="config/prod.tfvars" -out="prod.tfplan"
-terraform show "prod.tfplan"
-terraform apply "prod.tfplan"
-terraform output
-terraform state list
+powershell -ExecutionPolicy Bypass -File .\Deploy-All.ps1 -AutoApprove
 ```
 
-Read project-specific notes and import steps in:
+For guided manual mode, plan-only runs, backend reuse, and import workflow, read:
 
 ```text
 projects/aws-mega-prod/README.md
